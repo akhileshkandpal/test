@@ -1,0 +1,7 @@
+name: /workspaces/test/venv
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pandas
+prefix: /workspaces/test/venv
